@@ -4,12 +4,22 @@
 
 A minimal, non-commercial static website used to
 demonstrate source control, website deployment,
-public HTTPS accessibility and recovery.
+public HTTPS accessibility, client-side interaction
+and recovery.
 
 ## Contents
 
-- `index.html` — website content and structure.
-- `styles.css` — website presentation.
+- `index.html` — website structure, content and JavaScript interactions.
+- `styles.css` — website presentation and responsive styling.
+
+## Interactive demonstrations
+
+- A button switches a status panel between blue and orange.
+- A multiple-choice question displays the selected answer
+  and whether it is correct only after the Submit button is pressed.
+
+All interaction runs locally in the visitor's browser.
+No external libraries, services, analytics, tracking or data collection are used.
 
 ## Deployment
 
