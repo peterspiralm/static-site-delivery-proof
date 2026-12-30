@@ -18,23 +18,98 @@
             <h2>Successful deployment check</h2>
 
             <p>
-                This is a simple static HTML and CSS website.
-                It demonstrates source control, website publication
-                and public HTTPS accessibility.
+                This is a simple static HTML, CSS and JavaScript website.
+                It demonstrates source control, website publication,
+                public HTTPS accessibility and basic client-side interaction.
             </p>
 
             <p>
-                This page contains placeholder content only.
+                This page contains demonstration content only.
             </p>
 
-            <div class="status">
+            <div class="status" id="status-panel">
                 Static website successfully loaded.
             </div>
+
+            <section class="interactive-demo" aria-labelledby="colour-heading">
+                <h2 id="colour-heading">Colour toggle demonstration</h2>
+                <p>Press the button to switch the panel between blue and orange.</p>
+                <button type="button" id="colour-toggle" aria-pressed="false">
+                    Change panel colour
+                </button>
+            </section>
+
+            <section class="interactive-demo" aria-labelledby="quiz-heading">
+                <h2 id="quiz-heading">Multiple-choice demonstration</h2>
+                <form id="quiz-form">
+                    <fieldset>
+                        <legend>Which technology is responsible for making a web page interactive?</legend>
+
+                        <label class="answer-option">
+                            <input type="radio" name="answer" value="HTML">
+                            HTML
+                        </label>
+
+                        <label class="answer-option">
+                            <input type="radio" name="answer" value="CSS">
+                            CSS
+                        </label>
+
+                        <label class="answer-option">
+                            <input type="radio" name="answer" value="JavaScript">
+                            JavaScript
+                        </label>
+
+                        <label class="answer-option">
+                            <input type="radio" name="answer" value="HTTP">
+                            HTTP
+                        </label>
+                    </fieldset>
+
+                    <button type="submit">Submit answer</button>
+                </form>
+
+                <div class="result" id="quiz-result" role="status" aria-live="polite" hidden></div>
+            </section>
         </section>
 
         <footer>
             <p>Minimal static website demonstration.</p>
         </footer>
     </main>
+
+    <script>
+        const colourToggle = document.getElementById("colour-toggle");
+        const statusPanel = document.getElementById("status-panel");
+
+        colourToggle.addEventListener("click", () => {
+            const isOrange = statusPanel.classList.toggle("orange");
+            statusPanel.classList.toggle("blue", !isOrange);
+            colourToggle.setAttribute("aria-pressed", String(isOrange));
+        });
+
+        const quizForm = document.getElementById("quiz-form");
+        const quizResult = document.getElementById("quiz-result");
+
+        quizForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+
+            const selected = quizForm.querySelector('input[name="answer"]:checked');
+
+            quizResult.hidden = false;
+            quizResult.classList.remove("correct", "incorrect");
+
+            if (!selected) {
+                quizResult.textContent = "Please select an answer before submitting.";
+                return;
+            }
+
+            const isCorrect = selected.value === "JavaScript";
+            quizResult.classList.add(isCorrect ? "correct" : "incorrect");
+            quizResult.textContent = isCorrect
+                ? "Your selected answer: JavaScript. Correct!"
+                : "Your selected answer: " + selected.value + ". Not quite. The correct answer is JavaScript.";
+        });
+    </script>
 </body>
 </html>
