@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="A simple static website deployment demonstration.">
-    <title>Static Site Delivery Proof — Version 1.1</title>
+    <title>Static Site Delivery Proof</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <main class="container">
         <header>
-            <p class="eyebrow">STATIC WEBSITE DEMONSTRATION · VERSION 1.1</p>
+            <p class="eyebrow">STATIC WEBSITE DEMONSTRATION</p>
             <h1>Static Site Delivery Proof</h1>
         </header>
 
@@ -71,21 +71,10 @@
 
                 <div class="result" id="quiz-result" role="status" aria-live="polite" hidden></div>
             </section>
-
-            <section class="interactive-demo" aria-labelledby="feedback-heading">
-                <h2 id="feedback-heading">Interactive feedback demonstration</h2>
-                <p>Choose the response that best describes this demonstration.</p>
-                <div class="feedback-options">
-                    <button type="button" class="feedback-option">Interesting</button>
-                    <button type="button" class="feedback-option">Needs improvement</button>
-                    <button type="button" class="feedback-option">Not sure</button>
-                </div>
-                <div class="result feedback-result" id="feedback-result" role="status" aria-live="polite" hidden></div>
-            </section>
         </section>
 
         <footer>
-            <p>Minimal static website demonstration · Version 1.1</p>
+            <p>Minimal static website demonstration.</p>
         </footer>
     </main>
 
@@ -120,17 +109,6 @@
             quizResult.textContent = isCorrect
                 ? "Your selected answer: JavaScript. Correct!"
                 : "Your selected answer: " + selected.value + ". Not quite. The correct answer is JavaScript.";
-        });
-
-        const feedbackResult = document.getElementById("feedback-result");
-        const feedbackOptions = document.querySelectorAll(".feedback-option");
-
-        feedbackOptions.forEach((button) => {
-            button.addEventListener("click", () => {
-                feedbackResult.hidden = false;
-                feedbackResult.classList.remove("correct", "incorrect");
-                feedbackResult.textContent = "Your response: " + button.textContent + ". Thank you for trying the demonstration.";
-            });
         });
     </script>
 </body>
