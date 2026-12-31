@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ee">
+  <meta name="description" content="SpiralM presentation website prototype — sample content only.">
+  <title>SpiralM — Explore</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="prototype-note">DESIGN PROTOTYPE · SAMPLE CONTENT · NOT A LIVE STORE</div>
+  <header class="site-header">
+    <button class="menu-button" id="menu-toggle" aria-label="Open secondary menu" aria-expanded="false">☰</button>
+    <a class="wordmark" href="#explore" aria-label="SpiralM home">spiral<span>m</span></a>
+    <span class="header-spacer" aria-hidden="true"></span>
+  </header>
+  <aside class="side-menu" id="side-menu" hidden>
+    <button class="menu-close" id="menu-close" aria-label="Close menu">×</button>
+    <p class="eyebrow">DISCOVER SPIRALM</p>
+    <a href="#explore">Explore</a>
+    <a href="#categories">Categories</a>
+    <a href="#collections">Collections</a>
+    <a href="#search">Search</a>
+    <div class="menu-divider"></div>
+    <p class="menu-note">Contact details will be added when supplied and approved by the owner.</p>
+    <span class="menu-label">CONTACT · NOT YET CONFIGURED</span>
+  </aside>
+  <main id="app" tabindex="-1">
+    <section class="page-heading">
+      <p class="eyebrow">A CURATED WORLD OF THE UNEXPECTED</p>
+      <h1>Find something<br><em>unordinary.</em></h1>
+      <p class="intro">A growing collection of distinctive objects, materials and creative works. Take a closer look.</p>
+    </section>
+    <section id="view" aria-live="polite"></section>
+  </main>
+  <nav class="bottom-nav" aria-label="Primary navigation">
+    <a href="#explore" data-route="explore" class="active"><span class="nav-symbol">✳</span><span>Explore</span></a>
+    <a href="#categories" data-route="categories"><span class="nav-symbol">▦</span><span>Categories</span></a>
+    <a href="#collections" data-route="collections"><span class="nav-symbol">◫</span><span>Collections</span></a>
+    <a href="#search" data-route="search"><span class="nav-symbol">⌕</span><span>Search</span></a>
+  </nav>
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged item image">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close enlarged image">×</button>
+    <button class="lightbox-arrow prev" id="lightbox-prev" aria-label="Previous image">‹</button>
+    <div class="lightbox-art" id="lightbox-art"></div>
+    <button class="lightbox-arrow next" id="lightbox-next" aria-label="Next image">›</button>
+    <p id="lightbox-caption"></p>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
