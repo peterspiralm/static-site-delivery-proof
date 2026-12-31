@@ -1,9 +1,5 @@
 # Static Site Delivery Proof
 
-## Current release
-
-Version 1.1
-
 ## Purpose
 
 A minimal, non-commercial static website used to
@@ -21,16 +17,9 @@ and recovery.
 - A button switches a status panel between blue and orange.
 - A multiple-choice question displays the selected answer
   and whether it is correct only after the Submit button is pressed.
-- Three feedback buttons display the visitor's selected response.
 
 All interaction runs locally in the visitor's browser.
-Responses are displayed on the page only; they are not transmitted or stored.
 No external libraries, services, analytics, tracking or data collection are used.
-
-## Version history
-
-- Version 1.0 — original colour-toggle and multiple-choice demonstrations.
-- Version 1.1 — adds the interactive feedback demonstration.
 
 ## Deployment
 
