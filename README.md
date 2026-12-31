@@ -48,3 +48,14 @@ Do not add:
 
 The repository is intentionally independent of any
 private project repository.
+
+
+## SpiralM visual prototype
+
+A separate sample-only SpiralM presentation prototype is available in `spiralm-prototype/`. It is a public visual/interaction demonstration, not a production website. It contains invented sample names and CSS artwork placeholders only; it contains no owner contact details, live inventory, private project records, credentials or customer information.
+
+If GitHub Pages is publishing the repository root, the prototype is available at:
+
+https://peterspiralm.github.io/static-site-delivery-proof/spiralm-prototype/
+
+The prototype is intentionally incomplete. It demonstrates responsive presentation, four-destination navigation, sample category/collection browsing, explicit search submission and a sample item/gallery view. It does not provide production content administration, authentication, real item photography, persistent data or transactional features.
