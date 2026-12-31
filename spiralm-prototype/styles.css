@@ -34,3 +34,9 @@
 .lightbox-arrow.next{right:5px}
 .lightbox p{z-index:5;left:52px;right:52px;bottom:7px;margin:0;text-align:center}
 @media(max-width:600px){.photo-lightbox{top:52px;right:48px;bottom:44px;left:48px}.lightbox-arrow{width:38px;height:52px}.lightbox-arrow.prev{left:4px}.lightbox-arrow.next{right:4px}}
+
+/* Hard-bound the photo panel to the overlay's actual containing block. */
+#lightbox{width:100vw!important;max-width:100vw!important;left:0!important;right:0!important}
+#lightbox .photo-lightbox{position:absolute!important;left:48px!important;right:48px!important;top:52px!important;bottom:44px!important;width:auto!important;height:auto!important;max-width:none!important;max-height:none!important;min-width:0!important;min-height:0!important;margin:0!important;transform:none!important}
+#lightbox .photo-lightbox img{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important}
+@media(max-width:600px){#lightbox .photo-lightbox{left:48px!important;right:48px!important;top:52px!important;bottom:44px!important}}
