@@ -4,3 +4,6 @@
 @media(max-width:560px){main{padding-top:30px}.detail-layout{grid-template-columns:1fr;gap:22px}.detail-main-art{height:65vw;max-height:420px}.detail-copy h2{font-size:34px}.section-head{margin-top:30px}.section-head h2{font-size:25px}}
 
 .photo-art{background:#fff}.photo-art:before,.photo-art:after{display:none}.photo-art img{display:block;width:100%;height:100%;object-fit:contain;background:#fff}.thumb .photo-art img{object-fit:cover}.photo-lightbox{background:#fff}.photo-lightbox img{width:100%;height:100%;object-fit:contain;display:block}
+
+/* Photo viewer must not inherit the legacy CSS illustration layer. */
+.photo-lightbox:before,.photo-lightbox:after{display:none;content:none}
