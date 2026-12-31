@@ -40,3 +40,19 @@
 #lightbox .photo-lightbox{position:absolute!important;left:48px!important;right:48px!important;top:52px!important;bottom:44px!important;width:auto!important;height:auto!important;max-width:none!important;max-height:none!important;min-width:0!important;min-height:0!important;margin:0!important;transform:none!important}
 #lightbox .photo-lightbox img{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important}
 @media(max-width:600px){#lightbox .photo-lightbox{left:48px!important;right:48px!important;top:52px!important;bottom:44px!important}}
+
+/* Stabilise item detail image sizing inside narrow and rotated phone viewports. */
+.detail-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.detail-layout>div,.detail-copy{min-width:0}
+.detail-main-art{display:block;min-width:0;max-width:100%;overflow:hidden}
+.detail-main-art .photo-art{width:100%;max-width:100%;min-width:0}
+.detail-main-art .photo-art img{width:100%;height:100%;max-width:100%;min-width:0;object-fit:contain}
+@media(max-width:560px){.detail-layout{grid-template-columns:minmax(0,1fr)}}
+/* Recalculate the overlay from its fixed containing block after orientation changes. */
+#lightbox{position:fixed!important;inset:0!important;width:auto!important;height:auto!important;min-width:0!important;max-width:none!important;transform:none!important;overflow:hidden!important}
+#lightbox .photo-lightbox{position:absolute!important;inset:52px 48px 44px 48px!important;width:auto!important;height:auto!important;min-width:0!important;max-width:none!important;max-height:none!important;transform:none!important}
+#lightbox .photo-lightbox img{display:block;width:100%!important;height:100%!important;min-width:0!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important}
+@media(orientation:landscape) and (max-height:600px){
+ #lightbox .photo-lightbox{inset:42px 56px 38px 56px!important}
+ #lightbox .lightbox-arrow{top:50%!important}
+}
