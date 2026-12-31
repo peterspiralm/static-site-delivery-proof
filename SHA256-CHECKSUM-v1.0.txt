@@ -1,0 +1,5 @@
+Archive name: static-site-delivery-proof-release-v1.0.zip
+Version : 1.0
+Source commit:??? 
+SHA-256 checksum: 
+006f28628c7cf16c565ca9ccc432fa6a90b144a9dc902ed8f0fb294f57f6caf6
