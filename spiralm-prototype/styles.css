@@ -38,3 +38,10 @@
 /* The lightbox geometry is set from VisualViewport by app.js.
    Do not override its left/top/size/transform here: those values must track
    browser pinch-zoom and orientation changes. */
+
+/* Prevent intrinsic image dimensions from widening the item-detail grid. */
+.detail-layout,.detail-layout>*{min-width:0;max-width:100%;box-sizing:border-box}
+.detail-main-art{box-sizing:border-box;max-width:100%;min-width:0;overflow:hidden}
+.detail-main-art .photo-art{width:100%;max-width:100%;min-width:0;overflow:hidden}
+.detail-main-art .photo-art img{width:100%;max-width:100%;height:100%;object-fit:contain}
+#lightbox-art img{will-change:transform;transform-origin:center center;user-select:none;-webkit-user-drag:none}
