@@ -7,3 +7,10 @@
 
 /* Photo viewer must not inherit the legacy CSS illustration layer. */
 .photo-lightbox:before,.photo-lightbox:after{display:none;content:none}
+
+/* Keep lightbox navigation above the image and legible on white artwork. */
+.lightbox-arrow{z-index:3;width:48px;height:58px;display:grid;place-items:center;border-radius:8px;background:#171614b8;color:#fff;text-shadow:0 1px 3px #000;line-height:1}
+.lightbox-arrow.prev{left:8px}
+.lightbox-arrow.next{right:8px}
+.photo-lightbox{place-items:center}
+.photo-lightbox img{object-position:center 46%}
