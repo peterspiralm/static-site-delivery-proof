@@ -97,3 +97,9 @@
  .item-grid{column-gap:24px;row-gap:32px}
  .item-card>.art{aspect-ratio:4/3}
 }
+
+
+/* Minimal Explore introduction: retain the header and use the three-word brand statement. */
+.page-heading{max-width:100%;margin:0 auto 22px;padding:22px 0 8px;text-align:center}
+.page-heading h1{font:clamp(27px,7.2vw,48px)/1.12 var(--serif);letter-spacing:-.8px;color:var(--ink)}
+@media(min-width:760px){.page-heading{margin:0 auto 28px;padding:28px 0 10px}.page-heading h1{font-size:clamp(38px,4.8vw,54px)}}
