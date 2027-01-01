@@ -115,3 +115,8 @@
 .page-heading{max-width:100%;width:100%;margin:0 auto 12px;padding:8px 0 2px;text-align:center}
 .page-heading .explore-brand-image{display:block;width:100%;height:auto;max-width:100%;margin:0 auto;object-fit:contain}
 @media(min-width:760px){.page-heading{max-width:820px;margin:0 auto 18px;padding:12px 0 4px}}
+
+
+/* Owner-requested Explore placement: bring the logo close beneath the header divider. */
+@media(max-width:759px){main{padding-top:5px}.page-heading{padding-top:5px;margin-top:0}}
+@media(min-width:760px){main{padding-top:10px}.page-heading{padding-top:5px}}
