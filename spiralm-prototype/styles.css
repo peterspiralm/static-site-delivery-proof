@@ -120,3 +120,7 @@
 /* Owner-requested Explore placement: bring the logo close beneath the header divider. */
 @media(max-width:759px){main{padding-top:5px}.page-heading{padding-top:5px;margin-top:0}}
 @media(min-width:760px){main{padding-top:10px}.page-heading{padding-top:5px}}
+
+
+/* Fine-tune the gap below the Explore brand artwork. */
+.page-heading{margin-bottom:4px}
