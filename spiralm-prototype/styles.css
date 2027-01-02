@@ -148,3 +148,8 @@
 @media(max-width:560px){
   .item-card .item-name{font-size:19px;line-height:1.16}
 }
+
+
+/* Owner-selected Explore item-title typeface — option E, Cabin. */
+.item-card .item-name{font-family:"Cabin",Arial,Helvetica,sans-serif;font-size:20px;font-weight:400;line-height:1.18;letter-spacing:-.25px}
+@media(max-width:560px){.item-card .item-name{font-size:19px;line-height:1.2}}
