@@ -233,3 +233,7 @@
 
 /* Explore item-card surface experiment — soft, restrained shadow. */
 .item-card{box-shadow:0 2px 10px rgba(41,40,36,.08)}
+
+
+/* Explore item-card final inset adjustment — remove outer padding. */
+.item-card{padding:0}
