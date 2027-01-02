@@ -207,3 +207,7 @@
 
 /* Explore category tag — align brand accent with the active navigation and wordmark. */
 .item-card .tag{color:var(--orange)}
+
+
+/* Explore category tag — improve clarity while retaining the shared brand orange. */
+.item-card .tag{font-weight:600;color:var(--orange)}
