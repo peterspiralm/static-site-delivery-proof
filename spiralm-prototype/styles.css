@@ -229,3 +229,7 @@
 
 /* Warm card surface experiment — 2px inner padding. */
 .item-card{padding:2px}
+
+
+/* Explore item-card surface experiment — soft, restrained shadow. */
+.item-card{box-shadow:0 2px 10px rgba(41,40,36,.08)}
