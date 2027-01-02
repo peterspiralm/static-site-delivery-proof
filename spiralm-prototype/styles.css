@@ -170,3 +170,7 @@
 
 /* Explore image framing experiment — preserve the complete source image within the 2:3 portrait frame. */
 .item-card .photo-art img{object-fit:contain;object-position:center center;background:#eee9e1}
+
+
+/* Revert rejected contain experiment; restore full-frame cover pending a better object-focused crop. */
+.item-card .photo-art img{object-fit:cover;object-position:center center;background:#eee9e1}
