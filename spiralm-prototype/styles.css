@@ -215,3 +215,9 @@
 
 /* Explore item-card surface experiment — fine neutral outline, no fill. */
 .item-card{border:1px solid var(--line);border-radius:14px;padding:8px}
+
+
+/* Fine-border card refinement — remove image inset while retaining text breathing room. */
+.item-card{padding:0}
+.item-card .item-name,.item-card .item-meta{padding-left:8px;padding-right:8px}
+.item-card .tag{padding-left:8px;padding-right:8px}
