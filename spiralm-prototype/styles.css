@@ -211,3 +211,7 @@
 
 /* Explore category tag — improve clarity while retaining the shared brand orange. */
 .item-card .tag{font-weight:600;color:var(--orange)}
+
+
+/* Explore item-card surface experiment — fine neutral outline, no fill. */
+.item-card{border:1px solid var(--line);border-radius:14px;padding:8px}
