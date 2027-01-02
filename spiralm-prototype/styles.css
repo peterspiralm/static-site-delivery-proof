@@ -124,3 +124,14 @@
 
 /* Fine-tune the gap below the Explore brand artwork. */
 .page-heading{margin-bottom:4px}
+
+
+/* Explore item-card experiment — give object photography more prominence. */
+.item-card>.art{
+  aspect-ratio:4/5;
+  height:auto;
+  min-height:0;
+}
+@media(min-width:760px){
+  .item-card>.art{aspect-ratio:4/5}
+}
