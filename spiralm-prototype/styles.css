@@ -225,3 +225,7 @@
 
 /* Explore item-card surface experiment — restrained warm surface. */
 .item-card{background:#F1ECE3}
+
+
+/* Warm card surface experiment — 2px inner padding. */
+.item-card{padding:2px}
