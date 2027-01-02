@@ -221,3 +221,7 @@
 .item-card{padding:0}
 .item-card .item-name,.item-card .item-meta{padding-left:8px;padding-right:8px}
 .item-card .tag{padding-left:8px;padding-right:8px}
+
+
+/* Explore item-card surface experiment — restrained warm surface. */
+.item-card{background:#F1ECE3}
