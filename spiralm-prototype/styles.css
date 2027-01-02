@@ -237,3 +237,7 @@
 
 /* Explore item-card final inset adjustment — remove outer padding. */
 .item-card{padding:0}
+
+
+/* Owner-selected card shadow: C (Light), with 2px horizontal offset. */
+.item-card{box-shadow:2px 2px 8px rgba(41,40,36,.08)}
