@@ -166,3 +166,7 @@
 /* Owner-selected Explore item image ratio — 2:3 portrait experiment. */
 .item-card>.art{aspect-ratio:2/3;height:auto;min-height:0}
 @media(min-width:760px){.item-card>.art{aspect-ratio:2/3}}
+
+
+/* Explore image framing experiment — preserve the complete source image within the 2:3 portrait frame. */
+.item-card .photo-art img{object-fit:contain;object-position:center center;background:#eee9e1}
