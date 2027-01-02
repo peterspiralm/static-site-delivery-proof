@@ -178,3 +178,7 @@
 
 /* Explore item image corners — owner-selected extra-subtle 2px radius. */
 .item-card>.art{border-radius:2px;overflow:hidden}
+
+
+/* Explore item image corners — subtle 4px radius experiment. */
+.item-card>.art{border-radius:4px;overflow:hidden}
