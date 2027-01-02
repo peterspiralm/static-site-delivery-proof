@@ -203,3 +203,7 @@
 /* Explore item text alignment — centre title, subtitle and category tag. */
 .item-card .item-name,.item-card .item-meta,.item-card .tag{text-align:center}
 .item-card{ text-align:center }
+
+
+/* Explore category tag — align brand accent with the active navigation and wordmark. */
+.item-card .tag{color:var(--orange)}
