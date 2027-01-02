@@ -194,3 +194,7 @@
 
 /* Explore item image corners — moderate 8px radius experiment. */
 .item-card>.art{border-radius:8px;overflow:hidden}
+
+
+/* Explore item image corners — large 12px radius experiment. */
+.item-card>.art{border-radius:12px;overflow:hidden}
