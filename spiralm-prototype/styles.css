@@ -182,3 +182,7 @@
 
 /* Explore item image corners — subtle 4px radius experiment. */
 .item-card>.art{border-radius:4px;overflow:hidden}
+
+
+/* Explore item image corners — owner-requested pill treatment experiment. */
+.item-card>.art{border-radius:999px;overflow:hidden}
